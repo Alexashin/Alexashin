@@ -3,14 +3,14 @@
 </p>
 
 <p align="center">
-  <a href="https://alexashin.github.io"><img src="https://img.shields.io/badge/%D0%A1%D0%B0%D0%B9%D1%82-alexashin.github.io-5A9BFC?style=flat-square" alt="Сайт-портфолио"></a>
+  <a href="https://alexashin.com"><img src="https://img.shields.io/badge/%D0%A1%D0%B0%D0%B9%D1%82-alexashin.com-5A9BFC?style=flat-square" alt="Сайт-портфолио"></a>
   <a href="https://t.me/sjahmal"><img src="https://img.shields.io/badge/Telegram-%40sjahmal-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a>
   <a href="mailto:aleksashin.ar@gmail.com"><img src="https://img.shields.io/badge/Email-aleksashin.ar%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-Узкой специализации у меня нет. Беру задачи, в которых надо разобраться, и довожу до рабочего результата.
+Python backend и автоматизация: сервисы, боты и веб-панели, от базы до выкатки на сервер. Понимаю и железо: сети, серверы, датчики.
 
-Кейсы со скриншотами, цены и контакты собраны на сайте: **[alexashin.github.io](https://alexashin.github.io)**.
+Кейсы со скриншотами и контакты собраны на сайте: **[alexashin.com](https://alexashin.com)**.
 
 ## Проекты
 
@@ -22,7 +22,7 @@
     </td>
     <td width="50%" valign="top">
       <img src="assets/card-samplit.svg" alt="Samplit" width="100%">
-      <p>Один MIDI-удар запускает записи сразу с нескольких микрофонов, и каждый микрофон можно вывести на отдельный канал в DAW. Свой формат упакованных сэмплов и лицензирование. Дипломная работа.</p>
+      <p>Один MIDI-удар запускает записи сразу с нескольких микрофонов, и каждый микрофон можно вывести на отдельный канал в DAW. Сервер лицензий и выпусков на FastAPI с веб-панелью, выкатка из GitHub Actions. Дипломная работа.</p>
     </td>
   </tr>
   <tr>
@@ -38,7 +38,7 @@
   <tr>
     <td width="50%" valign="top">
       <img src="assets/card-education.svg" alt="Обучение сотрудников" width="100%">
-      <p>Модули, уроки, тесты после каждого урока и итоговая аттестация. Используется в реальной работе.</p>
+      <p>Модули, уроки, тесты после каждого урока и итоговая аттестация. Через неё прошли обучение около 40 сотрудников.</p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Alexashin/vpf-pwa-web"><img src="assets/card-vpf.svg" alt="VPF PWA" width="100%"></a>
@@ -46,6 +46,13 @@
     </td>
   </tr>
 </table>
+
+### Ещё
+
+- [BrowserNode](https://alexashin.com/projects/browsernode/): сервис на Python для ведения десятков аккаунтов: очередь публикаций, веб-панель, Telegram-бот, мониторинг. Код закрыт.
+- [LoadCast](https://alexashin.com/projects/loadcast/): прогноз электропотребления сетью GRU, бюджет и заявки. FastAPI, PyTorch. Учебный проект.
+- [IRLoader 2](https://github.com/Alexashin/IRLoader): плагин для импульсов гитарных кабинетов на C++ и JUCE, с установщиком.
+- [AudioLab](https://github.com/Alexashin/AudioLab): одиннадцать аудиоплагинов с локальными нейросетями. Учебный проект.
 
 ## Стек
 
